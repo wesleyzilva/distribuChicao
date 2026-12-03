@@ -4,26 +4,27 @@ Estudo de 3 de dezembro de 2026. Complementa o [guia para o Chico](guia-para-o-c
 
 ## Resumo e recomendação
 
-Comece em São Carlos, mantenha o ponto de coleta e acrescente uma linha de entrega local contratada pelo vendedor. As rotas pagas pelas plataformas, de primeira ou de última milha, ficam para depois de haver volume contratado.
+Comece em São Carlos, pelo ponto de coleta. A entrega local contratada pelo vendedor é a segunda linha a testar, e só se as conversas de dezembro mostrarem pedidos dentro da cidade. As rotas pagas pelas plataformas ficam para depois de haver volume contratado.
 
 - **Cidade:** São Carlos. O imóvel é do Chico e não paga aluguel. A cidade tem 2,7 vezes a população e 3 vezes os MEIs de Pato Branco, e o Mercado Livre tem centro regional no distrito de Água Vermelha.
 - **Elo:** dentro da rede das plataformas, ponto e rotas recebem o que elas tabelam. O único trecho em que o operador combina o preço é a entrega local no mesmo dia, em que coleta e entrega são um trajeto só.
-- **Conta:** o ponto sobra R$ 639 a R$ 889 por mês com 100 pacotes por dia. A entrega local de moto empata perto de 19 entregas por dia a R$ 10 e sobra cerca de R$ 2,7 mil por mês com 30.
+- **Conta:** o ponto sobra R$ 639 a R$ 889 por mês com 100 pacotes por dia. A entrega local de moto empata perto de 19 entregas por dia a R$ 10 e sobra cerca de R$ 2,7 mil por mês com 30. O difícil é chegar a esse volume: pela proporção da população, um vendedor de marketplace com 20 pedidos por dia teria um pedido para São Carlos a cada 40 dias.
 - **Rotas de plataforma:** pagam o trabalho de quem dirige. Com motorista contratado, uma rota de carro de R$ 220 fecha em R$ 58 negativos por dia.
 - **Trava de contrato:** a Agência Shopee não pode coletar em vendedores, pagar alguém para coletar nem ser motorista da Shopee. Ponto e rotas da Shopee não cabem no mesmo CNPJ, e a entrega contratada pelo vendedor depende de resposta por escrito.
 - **Pato Branco:** só com um operador local de confiança. A Shopee tem hub de última milha lá desde novembro de 2024, mas a região soma 200 mil pessoas, contra 520 mil em São Carlos e Araraquara.
 
-Em dezembro, o passo é perguntar por escrito à Shopee e ao Mercado Livre o que o contrato do ponto permite e conversar com 20 vendedores de São Carlos. Os valores de receita e custo são premissas declaradas na seção da conta, para trocar pelos números do piloto.
+Em dezembro, o passo é perguntar por escrito à Shopee e ao Mercado Livre o que o contrato do ponto permite e conversar com 20 vendedores de São Carlos. Em 15 de janeiro, essas conversas decidem se a entrega local vira piloto. Os valores de receita e custo são premissas declaradas na seção da conta, para trocar pelos números do piloto.
 
 ## O que o repositório já é hoje
 
-O repositório descreve um ponto de coleta e postagem em São Carlos, ainda sem operação: é um plano, não um sistema. São três arquivos, e só um carrega o conteúdo.
+O repositório descreve um ponto de coleta e postagem em São Carlos, ainda sem operação: é um plano, não um sistema. Em 3 de dezembro de 2026 ele recebeu este estudo, e o guia e o README foram alinhados a ele.
 
 | Arquivo | O que traz |
 | --- | --- |
-| `guia-para-o-chico.html` | Guia de 18/11/2026 em nove abas: resumo, roadmap, dinheiro (com calculadora), embalagens e impostos, local e muro, concorrentes, por que ME, segurança e seguro, sites |
+| `guia-para-o-chico.html` | Guia em linguagem simples, atualizado em 03/12/2026, em dez abas: resumo, roadmap, dinheiro (com calculadora), embalagens e impostos, coleta e entrega, local e muro, concorrentes, por que ME, segurança e seguro, sites |
+| `estudo-primeira-e-ultima-milha.md` | Este estudo, com as fontes; os dois diagramas ficam em `img/` |
+| `README.md` | Plano mestre, versão 3, de 03/12/2026 |
 | `index.html` | Redireciona para o guia (página do GitHub Pages) |
-| `README.md` | Plano mestre anterior, de 23/10/2026 |
 
 O que o guia já decidiu:
 
@@ -33,13 +34,13 @@ O que o guia já decidiu:
 - **Dinheiro:** R$ 8.650 a R$ 20.980 até abrir; custo fixo de R$ 700 a R$ 950 por mês; empate em 45 a 60 pacotes por dia com R$ 0,65 por pacote.
 - **Equipe:** o Wesley, sem salário no começo.
 
-O que falta para falar de primeira ou última milha:
+O que o repositório ainda não cobre, e o que mudou em 3 de dezembro:
 
-- O guia trata "buscar, embalar e despachar" como ideia futura, sem conta. É exatamente a primeira milha.
+- O guia tratava "buscar, embalar e despachar" como ideia futura, sem conta. É exatamente a primeira milha, e este estudo faz essa conta.
 - A calculadora só conhece comissão por pacote. Não há veículo, entregador, rota, combustível nem seguro de transporte.
 - A receita depende de a plataforma aprovar o ponto e de quanto ela decide pagar. O negócio não controla preço nem volume.
-- O README está desatualizado em três pontos: prazo do MVP (oito meses a partir de janeiro de 2026), protocolo de licenciamento (o guia diz que foi cancelado) e CNAE único 5320-2/02 (o guia já pede o de armazenagem).
-- O repositório é público e o README traz inscrição de IPTU, código do imóvel e número de protocolo. Vale tirar.
+- O README foi reescrito: o prazo, o protocolo cancelado e as atividades da empresa agora batem com o guia.
+- Os dados do imóvel e o número do protocolo saíram do README e do guia. Continuam no histórico do Git, que é público.
 
 ## Como a cadeia funciona e quem paga
 
@@ -121,7 +122,7 @@ Pato Branco só entra com alguém de confiança morando lá, porque o negócio �
 
 ## Primeira milha ou última milha
 
-Dentro da rede das plataformas, nenhuma das duas é bom começo para uma empresa pequena. A melhor porta é a entrega local, que faz a coleta e a entrega para o vendedor, sem centro logístico no meio.
+Dentro da rede das plataformas, nenhuma das duas é bom começo para uma empresa pequena. O começo é o ponto. A entrega local, que faz a coleta e a entrega para o vendedor sem centro logístico no meio, é a única porta com preço próprio, mas depende de um volume que a cidade talvez não tenha.
 
 | Caminho | Quem define o preço | Receita de referência | Para começar | Risco principal | Convive com o ponto? |
 | --- | --- | --- | --- | --- | --- |
@@ -130,12 +131,18 @@ Dentro da rede das plataformas, nenhuma das duas é bom começo para uma empresa
 | Última milha paga pela plataforma | Plataforma | R$ 112 a R$ 300 por rota de carro; R$ 550 por dia no [relato de um motorista](https://clickpetroleoegas.com.br/r-550-por-dia-em-rota-de-fiorino-entregador-diz-que-fez-r-2-750-em-5-dias-abasteceu-3-vezes-gastou-r-800-de-diesel-e-mostra-os-r-1-950-que-ficaram-na-semana-antes-dos-outros-btl96/) do Mercado Livre | Veículo e motorista; nos aplicativos, MEI no nome de quem dirige | Margem perto de zero com motorista contratado | Não para pacotes Shopee |
 | Entrega local contratada pelo vendedor | Operador e vendedor | R$ 12 a R$ 14 por pacote em um operador de Brasília; R$ 10 na conta deste estudo | Entregador com moto e baú; cadastro como empresa de entregas do Flex | Volume local desconhecido | A confirmar por escrito com Shopee e Mercado Livre |
 
-Por que a entrega local primeiro:
+Por que a entrega local é a segunda linha a testar:
 
 1. **O cliente existe.** O Mercado Livre só oferece [coleta no endereço](https://ecommercenapratica.com/blog/mercado-envios-coleta/) a quem vende, em geral, mais de 20 pedidos por dia. Abaixo disso, o vendedor posta em agência ou usa o Flex.
 2. **A plataforma ajuda a pagar.** Em itens abaixo de R$ 79, o Mercado Livre repassa ao vendedor os R$ 7,99 a R$ 11,99 cobrados do comprador, e a Shopee repassa R$ 10 por entrega. Com o operador a R$ 10, o vendedor fica entre R$ 2 de sobra e R$ 2 de custo por entrega.
 3. **A qualidade vira o produto.** O anúncio ganha o selo de entrega no mesmo dia, e o vendedor precisa de 97% de envios corretos na semana para manter a melhor exposição.
 4. **A mesma moto serve fora das plataformas.** Loja própria e comércio da cidade contratam a entrega sem depender de aprovação de ninguém.
+
+O limite dela é o volume. A conta de proporção abaixo não é medida, mas indica que ele é pequeno:
+
+- São Carlos tem cerca de 0,12% da população do país. Um vendedor de marketplace com 20 pedidos por dia teria, nessa proporção, um pedido para a própria cidade a cada 40 dias.
+- Para chegar às 19 entregas do empate só com marketplace, seriam precisos cerca de 760 vendedores desse porte. Se o selo de entrega no mesmo dia multiplicar por dez os pedidos locais, ainda seriam cerca de 76.
+- O volume teria de vir do comércio da cidade que vende por WhatsApp ou loja própria, onde todo pedido é local. Ali a concorrência são os serviços de motoboy, que este estudo não levantou.
 
 Por que as rotas de plataforma ficam para depois:
 
@@ -144,7 +151,7 @@ Por que as rotas de plataforma ficam para depois:
 - **A Coleta Shopee aceita empresa, mas colide com o ponto.** É a rota certa para uma segunda fase, em um CNPJ que não seja Agência Shopee e só depois de resposta escrita da Shopee.
 - **Itens a partir de R$ 79 pesam no vendedor.** Neles o Mercado Livre repassa só até 10% da tarifa, e a entrega local fica mais difícil de vender.
 
-Se o Mercado Livre também proibir ponto e entrega no mesmo CNPJ, a escolha passa a ser entre os dois. Pela conta, a entrega local rende mais por mês; o ponto vale pela vitrine e pelo fluxo de vendedores na porta.
+Se o Mercado Livre também proibir ponto e entrega no mesmo CNPJ, a escolha passa a ser entre os dois. Pela conta, a entrega local rende mais por mês se o volume existir. O ponto é o caminho de menor risco, e vale também pela vitrine e pelo fluxo de vendedores na porta.
 
 ## Estrutura do negócio
 
@@ -197,7 +204,7 @@ O que a conta mostra:
 
 - **Rota de plataforma remunera o volante.** Com diária de motorista, a rota de carro precisaria pagar R$ 282 para empatar. Com ajudante, a rota de R$ 550 fica R$ 36 negativa por dia.
 - **Escala não muda muito.** Os números da própria Amazon para um parceiro com frota dão lucro de 6% a 8% do faturamento.
-- **O preço da entrega local é a alavanca.** A R$ 12, o empate cai para cerca de 16 entregas por dia. A R$ 9, sobe para cerca de 21.
+- **O preço da entrega local é a alavanca.** A R$ 12, o empate cai para cerca de 16 entregas por dia. A R$ 9, sobe para cerca de 21. Nenhum desses volumes foi medido em São Carlos.
 - **A comissão do ponto cai com o volume.** Pela tabela da Shopee, 100 pacotes por dia em um só serviço pagam R$ 1.450 por mês, e não R$ 1.690. Postagem e retirada contam em faixas separadas, o que melhora a média.
 - **Fora da conta:** o tempo do Wesley, seguro de transporte e compra de veículo. Nenhum foi cotado.
 
@@ -211,21 +218,22 @@ O repositório hoje é um guia com calculadora. Para operar entrega, ele precisa
 4. **Rota, no piloto.** Até umas 30 paradas, dá para ordenar à mão no mapa. Acima disso, um roteirizador aberto, como OR-Tools ou VROOM sobre OSRM.
 5. **Cobrança, no piloto.** Extrato semanal por vendedor, tirado do registro de eventos, e nota de serviço emitida por API.
 6. **Painel, a partir de abril.** Entregas por dia e por vendedor, entregas no prazo, insucessos, custo por parada e receita por km. A régua de qualidade vem do Flex: 97% de envios corretos na semana.
-7. **Higiene do repositório.** Tirar do README os dados do imóvel e o protocolo, e nunca subir dado de vendedor ou de comprador.
+7. **Higiene do repositório.** Os dados do imóvel e o protocolo saíram do README e do guia em 3 de dezembro de 2026, mas seguem no histórico do Git. Daqui em diante, nunca subir dado de vendedor ou de comprador.
 
 ## Plano e marcos de decisão
 
-O plano encaixa a entrega local no calendário do guia: perguntas e conversas em dezembro, piloto em fevereiro e março, decisão em 15 de março. O ponto abre em 1º de abril, como já estava previsto.
+O plano segue o calendário do guia, com o ponto abrindo em 1º de abril. A entrega local entra como teste condicionado: as conversas de dezembro decidem em 15 de janeiro se há piloto, e o piloto decide em 15 de março se ela continua.
 
 ![Plano de dezembro de 2026 a junho de 2027, com os marcos de decisão](img/estudo-plano.png)
 
-O piloto termina antes da abertura do ponto, e a decisão de 15 de março sai com seis semanas de números.
+Se o marco de janeiro não passar, o piloto e o marco de março saem do plano e o resto segue igual. Se passar, o piloto termina antes da abertura do ponto, e a decisão de março sai com seis semanas de números.
 
 - **Dezembro, nesta ordem:** consulta de viabilidade já com os CNAEs de entrega, perguntas por escrito às duas plataformas e 20 conversas com vendedores.
-- **Piloto:** 10 vendedores, um entregador pago por dia, coleta até o horário de corte e entrega até a noite, só em São Carlos.
+- **Marco de 15 de janeiro:** o piloto só acontece se as conversas apontarem pelo menos 20 entregas por dia dentro de São Carlos, somando vendedores de marketplace e comércio local.
+- **Piloto, de 1º de fevereiro a 12 de março:** 10 vendedores, um entregador pago por dia, coleta até o horário de corte e entrega até a noite, só em São Carlos.
 - **Marco de 15 de março:** a entrega local segue se a última quinzena do piloto fechar com média de 20 entregas por dia, acima do empate, e 97% no prazo. Abaixo disso, ela para e o ponto abre sozinho, como no guia.
-- **Marco de 30 de junho:** com três meses de ponto e de entrega, decidir sobre a Coleta Shopee em outro CNPJ e sobre repetir o modelo em Pato Branco.
-- **Se a resposta das plataformas for não:** a candidatura do ponto espera o marco de março, que passa a escolher entre ponto e entrega.
+- **Marco de 30 de junho:** com três meses de ponto, decidir sobre a Coleta Shopee em outro CNPJ e sobre repetir o modelo em Pato Branco.
+- **Se as plataformas disserem não:** só há escolha a fazer se o piloto acontecer. Nesse caso a candidatura do ponto espera o marco de março, que decide entre ponto e entrega.
 
 ## Riscos e o que validar
 
@@ -234,7 +242,7 @@ O maior risco é montar a entrega em cima de um contrato que a proíbe. O segund
 | Risco | Por que importa | Como validar |
 | --- | --- | --- |
 | Contrato do ponto proíbe coletar ou entregar | Na Shopee é conduta grave, com rescisão | Perguntar por escrito à Shopee e ao Mercado Livre se o mesmo CNPJ pode ser ponto e empresa de entregas do Flex e da Entrega Direta |
-| Poucos pedidos locais | A conta precisa de cerca de 19 entregas por dia | 20 conversas com vendedores: quantos pedidos saem para São Carlos, Ibaté e Araraquara, e de que valor |
+| Poucos pedidos locais | A conta precisa de cerca de 19 entregas por dia, e a proporção da população indica poucos pedidos locais por vendedor | 20 conversas com vendedores: quantos pedidos saem para São Carlos, Ibaté e Araraquara, e de que valor |
 | Plataforma muda a regra | A Shopee altera a tarifa com 30 dias de aviso e encerra a parceria quando quiser | Não depender de uma só: ponto em mais de uma rede, entrega para loja própria e comércio local |
 | Aprovação do ponto demora | Um lojista relatou meses sem resposta da Shopee, enquanto a Jadlog respondeu rápido | Candidatar-se também ao Jadlog Pickup e ao Loggi Pontos |
 | Vínculo de emprego do entregador | Diária fixa, exclusividade e jornada aproximam o contrato de um emprego | Advogado trabalhista antes do piloto |
@@ -248,13 +256,14 @@ O que não consegui conferir:
 - Tarifa por pacote e termos de contrato das Agências Mercado Livre.
 - Se o Envios Extra tem rotas em São Carlos e quanto paga a Coleta Shopee na região.
 - Preço de entregador, de moto usada e de seguro de transporte em São Carlos.
+- Serviços de motoboy que já atendem o comércio de São Carlos, e o preço deles.
 - Base do Mercado Livre em Pato Branco.
 
 ## Fontes
 
 Páginas abertas em 3 de dezembro de 2026. Guias e relatos de terceiros servem de referência, não de tabela oficial.
 
-- **Repositório:** [wesleyzilva/distribuChicao](https://github.com/wesleyzilva/distribuChicao), versão de 18/11/2026.
+- **Repositório:** [wesleyzilva/distribuChicao](https://github.com/wesleyzilva/distribuChicao), lido na versão de 18/11/2026 e atualizado em 03/12/2026 junto com este estudo.
 - **Shopee, páginas oficiais:** [seja uma agência](https://spx.com.br/br/shopee-agency/seja-uma-agencia-shopee.html), [perguntas sobre agências](https://help.shopee.com.br/portal/4/article/147066-%5BPerguntas-Frequentes%5D-Tudo-Sobre-as-Ag%C3%AAncias-Shopee), [termos do ponto](https://help.shopee.com.br/portal/4/article/148797-%5BPol%C3%ADticas%5D-Termos-e-Condi%C3%A7%C3%B5es-de-Ponto-de-Distribui%C3%A7%C3%A3o-SHPX), [cidades do programa de entregadores](https://help.shopee.com.br/portal/4/article/173464-%5BCadastro%5D-Em-quais-cidades-est%C3%A1-dispon%C3%ADvel-a-entrega-como-Motorista-Parceiro-Shopee), [motorista parceiro](https://spx.com.br/br/driver/seja-um-motorista-parceiro.html), [coleta](https://spx.com.br/br/motorista-parceiro-de-coleta.html), [transferência](https://spx.com.br/en/driver/motorista-de-transferencia.html).
 - **Mercado Livre, guias e imprensa:** Hunter HUB sobre [ponto de coleta](https://hunterhub.com.br/blog/como-ser-ponto-de-coleta-mercado-livre/) e [Envios Flex](https://hunterhub.com.br/blog/mercado-envios-flex/); SellSync sobre [ganho do ponto](https://sellsync.ai/pt/blog/quanto-ganha-ponto-entrega-mercado-livre/) e [transportadora parceira](https://sellsync.ai/pt/blog/como-ser-transportadora-parceira-mercado-livre/); Ecommerce na Prática sobre [coleta](https://ecommercenapratica.com/blog/mercado-envios-coleta/); Vida de Motorista sobre [Envios Extra](https://vidademotorista.com.br/guia-mercado-envios-extra/); NoVolante, [vaga em São Carlos](https://api.novolante.com.br/Vaga/Detalhe/7879); Transporte Moderno sobre [Correios abaixo de 5%](https://transportemoderno.com.br/2026/08/21/mercado-livre-reduz-correios-a-menos-de-5-das-entregas/) e [72 centros](https://transportemoderno.com.br/2026/10/16/mercado-livre-preve-72-centros-logisticos-no-brasil/).
 - **Shopee, guias e imprensa:** Hunter HUB sobre [Entrega Direta](https://hunterhub.com.br/blog/shopee-entrega-direta/); Tecnologística sobre a [rede em 2026](https://www.tecnologistica.com.br/noticias/estrutura/21698/shopee-aumenta-em-mais-de-60-numero-de-centros-de-distribuicao-no-brasil-em-2026/); Mundo Logística sobre [hubs no Paraná](https://mundologistica.com.br/noticias/shopee-inaugura-seis-hubs-logisticos-no-parana); São Carlos em Rede sobre [Ibitinga](https://saocarlosemrede.com.br/shopee-ibitinga/); Serasa sobre [ganho do entregador](https://www.serasa.com.br/renda-extra/quanto-ganha-entregador-shopee/).
