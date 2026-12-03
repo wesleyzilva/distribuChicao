@@ -1,19 +1,19 @@
 # distribuChicao: primeira e última milha do e-commerce em São Carlos e Pato Branco
 
-Estudo de 3 de dezembro de 2026. Complementa o [guia para o Chico](guia-para-o-chico.html).
+Estudo de 3 de dezembro de 2026. Complementa o [guia para o Chico](index.html), que é a página do site.
 
 ## Resumo e recomendação
 
-Comece em São Carlos, pelo ponto de coleta. A entrega local contratada pelo vendedor é a segunda linha a testar, e só se as conversas de dezembro mostrarem pedidos dentro da cidade. As rotas pagas pelas plataformas ficam para depois de haver volume contratado.
+Comece em São Carlos, pelo ponto de coleta, mas confira o mapa de Agências Shopee antes de gastar na reforma: o mapa do Mercado Livre já mostra uma agência a 454 m do endereço. A entrega local contratada pelo vendedor é a segunda linha a testar, e só se as conversas de dezembro mostrarem pedidos dentro da cidade. As rotas pagas pelas plataformas ficam para depois de haver volume contratado.
 
-- **Cidade:** São Carlos. O imóvel é do Chico e não paga aluguel. A cidade tem 2,7 vezes a população e 3 vezes os MEIs de Pato Branco, e o Mercado Livre tem centro regional no distrito de Água Vermelha.
+- **Cidade:** São Carlos. O imóvel é do Chico e não paga aluguel. A cidade tem 2,7 vezes a população e 3 vezes os MEIs de Pato Branco. Em compensação, já tem 10 Agências Mercado Livre no mapa oficial, uma delas a 454 m do ponto.
 - **Elo:** dentro da rede das plataformas, ponto e rotas recebem o que elas tabelam. O único trecho em que o operador combina o preço é a entrega local no mesmo dia, em que coleta e entrega são um trajeto só.
 - **Conta:** o ponto sobra R$ 639 a R$ 889 por mês com 100 pacotes por dia. A entrega local de moto empata perto de 19 entregas por dia a R$ 10 e sobra cerca de R$ 2,7 mil por mês com 30. O difícil é chegar a esse volume: pela proporção da população, um vendedor de marketplace com 20 pedidos por dia teria um pedido para São Carlos a cada 40 dias.
 - **Rotas de plataforma:** pagam o trabalho de quem dirige. Com motorista contratado, uma rota de carro de R$ 220 fecha em R$ 58 negativos por dia.
 - **Trava de contrato:** a Agência Shopee não pode coletar em vendedores, pagar alguém para coletar nem ser motorista da Shopee. Ponto e rotas da Shopee não cabem no mesmo CNPJ, e a entrega contratada pelo vendedor depende de resposta por escrito.
 - **Pato Branco:** só com um operador local de confiança. A Shopee tem hub de última milha lá desde novembro de 2024, mas a região soma 200 mil pessoas, contra 520 mil em São Carlos e Araraquara.
 
-Em dezembro, o passo é perguntar por escrito à Shopee e ao Mercado Livre o que o contrato do ponto permite e conversar com 20 vendedores de São Carlos. Em 15 de janeiro, essas conversas decidem se a entrega local vira piloto. Os valores de receita e custo são premissas declaradas na seção da conta, para trocar pelos números do piloto.
+Em dezembro, os passos são conferir o mapa de Agências Shopee, perguntar por escrito à Shopee e ao Mercado Livre o que o contrato do ponto permite e conversar com 20 vendedores de São Carlos. Em 15 de janeiro, essas conversas decidem se a entrega local vira piloto. Os valores de receita e custo são premissas declaradas na seção da conta, para trocar pelos números do piloto.
 
 ## O que o repositório já é hoje
 
@@ -21,10 +21,10 @@ O repositório descreve um ponto de coleta e postagem em São Carlos, ainda sem 
 
 | Arquivo | O que traz |
 | --- | --- |
-| `guia-para-o-chico.html` | Guia em linguagem simples, atualizado em 03/12/2026, em dez abas: resumo, roadmap, dinheiro (com calculadora), embalagens e impostos, coleta e entrega, local e muro, concorrentes, por que ME, segurança e seguro, sites |
+| `index.html` | A página do GitHub Pages: o guia em linguagem simples, atualizado em 03/12/2026, em dez abas: resumo, roadmap, dinheiro (com calculadora), embalagens e impostos, coleta e entrega, local e muro, concorrentes, por que ME, segurança e seguro, sites |
 | `estudo-primeira-e-ultima-milha.md` | Este estudo, com as fontes; os dois diagramas ficam em `img/` |
 | `README.md` | Plano mestre, versão 3, de 03/12/2026 |
-| `index.html` | Redireciona para o guia (página do GitHub Pages) |
+| `guia-para-o-chico.html` | Endereço antigo do guia; só redireciona para o `index.html` |
 
 O que o guia já decidiu:
 
@@ -106,6 +106,8 @@ São Carlos é o mercado maior e já tem o imóvel. Pato Branco tem a mesma port
 | MEIs ativos em dezembro de 2025 | 27.364 | 9.049 |
 | Frota de veículos | 207,3 mil | 73,9 mil |
 | Piso de pedidos de e-commerce por dia | cerca de 1.840 | cerca de 680 |
+| Agências Mercado Livre no mapa oficial | 10 na busca a partir do ponto, a mais próxima a 454 m | 3 na cidade, duas delas no Centro |
+| Pontos dos Correios | 5: uma agência própria, duas franqueadas e duas comunitárias nos distritos | 3: uma própria, uma franqueada e uma comunitária em distrito |
 | Mercado Livre | [Centro regional](https://saocarlosemrede.com.br/centro-de-logistica-sao-carlos/) em Água Vermelha, na SP-318; a unidade local contrata motoristas de coleta e entrega | Sem fonte aberta que confirme base na cidade |
 | Shopee | Cidade no programa de entregadores; [centro de 23 mil m²](https://saocarlosemrede.com.br/shopee-ibitinga/) em obra em Ibitinga em 2025 | [Hub de última milha](https://mundologistica.com.br/noticias/shopee-inaugura-seis-hubs-logisticos-no-parana) aberto em novembro de 2024 |
 | Imóvel | Casa do Chico, sem aluguel | Nenhum |
@@ -116,7 +118,30 @@ População, PIB, emprego, MEIs e frota vêm da Caravela, que reproduz IBGE, RAI
 - **Por que é piso:** só o Mercado Livre vendeu [2,9 bilhões de itens](https://transportemoderno.com.br/2026/08/21/mercado-livre-reduz-correios-a-menos-de-5-das-entregas/) em 12 meses nos países onde opera. O fluxo real de pacotes é bem maior que o da conta.
 - **Vendedores:** das 767 empresas abertas em São Carlos de janeiro a outubro de 2026, 209 declararam atuar pela internet. A página de Pato Branco não traz esse dado.
 - **Mercado Livre em Pato Branco:** o título de uma reclamação pública cita um centro de distribuição na cidade. Não consegui abrir a página, então fica como pista a conferir.
-- **Concorrência de pontos:** o guia achou uma unidade Jadlog em São Carlos. Os mapas oficiais de agências só abrem no navegador e não foram conferidos em nenhuma das duas cidades.
+- **Concorrência de pontos:** os mapas do Mercado Livre, dos Correios e da Pegaki foram conferidos pelo Wesley em 3 de dezembro de 2026, e o detalhe está logo abaixo. Falta o mapa de Agências Shopee, nas duas cidades.
+
+### Pontos que já existem
+
+Já há uma Agência Mercado Livre a 454 m do endereço do ponto, aberta também aos sábados e domingos. As distâncias são as do mapa oficial, em linha reta, na busca que o Wesley fez em 3 de dezembro de 2026. Assumi que a busca partiu do CEP do ponto, como o guia orienta.
+
+| Agência Mercado Livre em São Carlos | Distância do ponto | Fim de semana |
+| --- | --- | --- |
+| Digypel, São Carlos 3 | 454 m | Sábado até 15h e domingo das 10h às 12h |
+| Efeito Matte, Jardim Jockey Clube | 2,4 km | Fechada |
+| Rua Miguel Petroni, 1535 | 2,5 km | Sábado até 13h |
+| Comercial Arcoville, Residencial Arcoville | 2,9 km | Sábado até 12h |
+| Carregue, Centro | 4 km | Sábado até 13h |
+| Bella Essência, Vila Costa do Sol | 4,8 km | Sábado até 13h |
+| Patota Brinquedos, Vila Prado | 4,9 km | Sábado até 13h |
+| Couple Decor, Avenida Sallum | 6 km | Sábado até 15h |
+| Qualita Refrigeração, Jardim Brasil | 6,2 km | Sábado até 12h30 |
+| Freitas Comercial Eletrônica, Jardim Tangará | 7,3 km | Sábado até 12h |
+
+- **O que isso muda:** a plataforma olha se falta ponto na região, e quem posta ou retira escolhe o mais perto. Com uma agência a 454 m, a aprovação do Mercado Livre nesse endereço fica menos provável e o volume, se vier, se divide.
+- **Correios:** São Carlos tem cinco pontos. O mais próximo do endereço, a AGF Costa do Sol, fica a cerca de 3,7 km em linha reta, pela minha conta com as coordenadas do mapa. É uma rede sem ponto perto do bairro.
+- **Pegaki:** o mapa mostra pelo menos dois pontos, no Centreville e na Vila Prado.
+- **Pato Branco:** três Agências Mercado Livre, duas no Centro e uma no Cristo Rei, esta aberta de segunda a sábado até 21h e aos domingos. Há três pontos dos Correios na cidade e mais duas agências em Francisco Beltrão.
+- **Shopee:** o mapa de agências ainda não foi conferido. É ele que decide se o ponto se sustenta nesse endereço.
 
 Pato Branco só entra com alguém de confiança morando lá, porque o negócio é de balcão e de rua. O roteiro seria o mesmo: mapas de agências, perguntas por escrito e conversas com vendedores antes de qualquer gasto.
 
@@ -126,7 +151,7 @@ Dentro da rede das plataformas, nenhuma das duas é bom começo para uma empresa
 
 | Caminho | Quem define o preço | Receita de referência | Para começar | Risco principal | Convive com o ponto? |
 | --- | --- | --- | --- | --- | --- |
-| Ponto de coleta, base do guia | Plataforma | R$ 0,20 a R$ 0,70 por pacote | Reforma leve e equipamentos, já orçados | Aprovação e volume dependem da plataforma | É o próprio ponto |
+| Ponto de coleta, base do guia | Plataforma | R$ 0,20 a R$ 0,70 por pacote | Reforma leve e equipamentos, já orçados | Aprovação e volume dependem da plataforma, e já há Agência Mercado Livre a 454 m | É o próprio ponto |
 | Primeira milha paga pela plataforma, a Coleta Shopee | Plataforma | Valor por rota, visto no aplicativo | Fiorino ou van, RNTRC e seguros de transporte | Valor da rota desconhecido antes do cadastro | Não com a Agência Shopee no mesmo CNPJ |
 | Última milha paga pela plataforma | Plataforma | R$ 112 a R$ 300 por rota de carro; R$ 550 por dia no [relato de um motorista](https://clickpetroleoegas.com.br/r-550-por-dia-em-rota-de-fiorino-entregador-diz-que-fez-r-2-750-em-5-dias-abasteceu-3-vezes-gastou-r-800-de-diesel-e-mostra-os-r-1-950-que-ficaram-na-semana-antes-dos-outros-btl96/) do Mercado Livre | Veículo e motorista; nos aplicativos, MEI no nome de quem dirige | Margem perto de zero com motorista contratado | Não para pacotes Shopee |
 | Entrega local contratada pelo vendedor | Operador e vendedor | R$ 12 a R$ 14 por pacote em um operador de Brasília; R$ 10 na conta deste estudo | Entregador com moto e baú; cadastro como empresa de entregas do Flex | Volume local desconhecido | A confirmar por escrito com Shopee e Mercado Livre |
@@ -228,7 +253,7 @@ O plano segue o calendário do guia, com o ponto abrindo em 1º de abril. A entr
 
 Se o marco de janeiro não passar, o piloto e o marco de março saem do plano e o resto segue igual. Se passar, o piloto termina antes da abertura do ponto, e a decisão de março sai com seis semanas de números.
 
-- **Dezembro, nesta ordem:** consulta de viabilidade já com os CNAEs de entrega, perguntas por escrito às duas plataformas e 20 conversas com vendedores.
+- **Dezembro, nesta ordem:** mapa de Agências Shopee no CEP do ponto, consulta de viabilidade já com os CNAEs de entrega, perguntas por escrito às duas plataformas e 20 conversas com vendedores.
 - **Marco de 15 de janeiro:** o piloto só acontece se as conversas apontarem pelo menos 20 entregas por dia dentro de São Carlos, somando vendedores de marketplace e comércio local.
 - **Piloto, de 1º de fevereiro a 12 de março:** 10 vendedores, um entregador pago por dia, coleta até o horário de corte e entrega até a noite, só em São Carlos.
 - **Marco de 15 de março:** a entrega local segue se a última quinzena do piloto fechar com média de 20 entregas por dia, acima do empate, e 97% no prazo. Abaixo disso, ela para e o ponto abre sozinho, como no guia.
@@ -237,10 +262,11 @@ Se o marco de janeiro não passar, o piloto e o marco de março saem do plano e 
 
 ## Riscos e o que validar
 
-O maior risco é montar a entrega em cima de um contrato que a proíbe. O segundo é não haver pedidos locais suficientes. Os dois se resolvem em dezembro, antes de qualquer gasto novo.
+O risco mais próximo é o bairro já estar atendido: há Agência Mercado Livre a 454 m do ponto. Depois vêm montar a entrega em cima de um contrato que a proíbe e não haver pedidos locais suficientes. Os três se conferem em dezembro, antes de qualquer gasto novo.
 
 | Risco | Por que importa | Como validar |
 | --- | --- | --- |
+| Bairro já atendido | Há Agência Mercado Livre a 454 m, e a plataforma olha se falta ponto na região | Conferir o mapa da Shopee no CEP do ponto antes da reforma; perguntar ao Mercado Livre se abre outra agência no bairro |
 | Contrato do ponto proíbe coletar ou entregar | Na Shopee é conduta grave, com rescisão | Perguntar por escrito à Shopee e ao Mercado Livre se o mesmo CNPJ pode ser ponto e empresa de entregas do Flex e da Entrega Direta |
 | Poucos pedidos locais | A conta precisa de cerca de 19 entregas por dia, e a proporção da população indica poucos pedidos locais por vendedor | 20 conversas com vendedores: quantos pedidos saem para São Carlos, Ibaté e Araraquara, e de que valor |
 | Plataforma muda a regra | A Shopee altera a tarifa com 30 dias de aviso e encerra a parceria quando quiser | Não depender de uma só: ponto em mais de uma rede, entrega para loja própria e comércio local |
@@ -252,7 +278,7 @@ O maior risco é montar a entrega em cima de um contrato que a proíbe. O segund
 
 O que não consegui conferir:
 
-- Mapas de agências da Shopee e do Mercado Livre nas duas cidades, que só abrem no navegador.
+- Mapa de Agências Shopee nas duas cidades, que só abre no navegador. O do Mercado Livre foi conferido pelo Wesley em 3 de dezembro de 2026.
 - Tarifa por pacote e termos de contrato das Agências Mercado Livre.
 - Se o Envios Extra tem rotas em São Carlos e quanto paga a Coleta Shopee na região.
 - Preço de entregador, de moto usada e de seguro de transporte em São Carlos.
@@ -271,3 +297,5 @@ Páginas abertas em 3 de dezembro de 2026. Guias e relatos de terceiros servem d
 - **Amazon e outras redes:** Mundo Logística sobre o [programa DSP](https://mundologistica.com.br/noticias/programa-de-logistica-da-amazon-auxilia-no-desenvolvimento-de-empreendedores-brasileiros) e os [Loggi Pontos](https://mundologistica.com.br/noticias/loggi-busca-pontos-parceiros-para-ampliar-conexao-logistica); Exame sobre o [Hub Delivery](https://exame.com/negocios/quer-ganhar-renda-extra-com-a-amazon-pequenos-negocios-se-tornam-canais-de-entregas-em-comunidades/); [Loggi](https://www.loggi.com/fazer-entregas/transportadoras-parceiras); [Correios](https://www.correios.com.br/parceria); [franquia Jadlog](https://franquias.portaldofranchising.com.br/franquia-jadlog/).
 - **Cidades e mercado:** Caravela para [São Carlos](https://www.caravela.info/municipios/sp/sao-carlos-sp), [Pato Branco](https://www.caravela.info/municipios/pr/pato-branco-pr), [Araraquara](https://www.caravela.info/municipios/sp/araraquara-sp) e [Francisco Beltrão](https://www.caravela.info/municipios/pr/francisco-beltrao-pr); São Carlos em Rede sobre o [polo logístico](https://saocarlosemrede.com.br/centro-de-logistica-sao-carlos/) e o [centro do Mercado Livre](https://saocarlosemrede.com.br/centro-de-distribuicao-do-mercado-livre-se-instalara-em-sao-carlos/); Mercado&Consumo sobre a [previsão da Abiacom](https://mercadoeconsumo.com.br/16/02/2026/ecommerce/e-commerce-cresce-15-no-brasil-e-se-aproxima-de-r-260-bilhoes-em-2026/); Agência Gov sobre a [população do país](https://agenciagov.ebc.com.br/noticias/202508/populacao-estimada-do-pais-chega-a-213-4-milhoes-de-habitantes-em-2025).
 - **Regras e custos:** ANTT sobre [requisitos do RNTRC](https://www.gov.br/antt/pt-br/assuntos/cargas/rntrc-1/requisitos) e o [FAQ antigo](http://appweb2.antt.gov.br/carga/rodoviario/faq.asp); [Resolução ANTT 5.982/2022](https://www.normasbrasil.com.br/norma/resolucao-5982-2022_433069.html); Mundo Logística sobre [seguros obrigatórios](https://mundologistica.com.br/noticias/regras-antt-seguros-obrigatorios-transporte-cargas-entram-em-vigor) e [IBS e CBS no Simples](https://mundologistica.com.br/noticias/transportadoras-simples-nacional-ibs-cbs); Portal Tributário sobre [transporte no Simples](https://www.portaltributario.com.br/guia/simples_transportes1.htm); SBT News sobre a [periculosidade](https://sbtnews.sbt.com.br/noticia/economia/motociclistas-com-carteira-assinada-passam-a-receber-adicional-de-periculosidade-a-partir-desta-sexta); AdvReview sobre o [Tema 1.291](https://advreview.com/blog/motorista-de-aplicativo-vinculo-emprego-stf); Meu Contador Online sobre [empresa de entregas](https://www.meucontadoronline.com.br/blog/abrir-empresa-de-entrega-para-o-mercado-livre/); Terra Brasil Notícias sobre os [preços da ANP](https://terrabrasilnoticias.com/2026/11/anp-aponta-preco-da-gasolina-em-r-647-e-etanol-a-r-429/).
+
+Mapas conferidos pelo Wesley em 3 de dezembro de 2026, no navegador: [Agências Mercado Livre](https://envios.mercadolivre.com.br/shipping/agencies-map?flow=drop-off-places), [pontos dos Correios no CEP Certo](https://cepcerto.com/pontos-coleta) e [pontos Pegaki](https://locationsmap.pegaki.com.br).

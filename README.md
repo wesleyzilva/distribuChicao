@@ -1,6 +1,6 @@
 # DistribuChicão - Master Plan, Log & Guia TPM (V3)
 
-Atualizado em 03/12/2026. Substitui a V2, de 23/10/2026, e segue o [guia para o Chico](guia-para-o-chico.html) e o [estudo de primeira e última milha](estudo-primeira-e-ultima-milha.md).
+Atualizado em 03/12/2026. Substitui a V2, de 23/10/2026, e segue o [guia para o Chico](index.html), que é a página do site, e o [estudo de primeira e última milha](estudo-primeira-e-ultima-milha.md).
 
 ## 1. Visão Geral do Projeto & Dados Mestres
 
@@ -20,8 +20,9 @@ Atualizado em 03/12/2026. Substitui a V2, de 23/10/2026, e segue o [guia para o 
 
 | Onde | O que traz |
 | --- | --- |
-| [guia-para-o-chico.html](guia-para-o-chico.html) | Guia e roadmap em linguagem simples, com calculadora. É a página inicial do site |
+| [index.html](index.html) | A página do site no GitHub Pages: guia e roadmap em linguagem simples, com calculadora |
 | [estudo-primeira-e-ultima-milha.md](estudo-primeira-e-ultima-milha.md) | Estudo de 03/12/2026 sobre coleta e entrega em São Carlos e Pato Branco, com as fontes |
+| guia-para-o-chico.html | Endereço antigo do guia. Só redireciona para o `index.html` |
 | [Portal Facilita SP](https://www.facilitasp.sp.gov.br) | Abertura de empresa e licenciamento (VRE) |
 | [Prefeitura de São Carlos](https://www.saocarlos.sp.gov.br) | Sistema GIAP, alvará, uso do solo e Plano Diretor |
 
@@ -31,7 +32,7 @@ Os demais sites oficiais estão na aba "Sites e dúvidas" do guia.
 
 | Data | O que aconteceu |
 | --- | --- |
-| 03/12/2026 | Estudo de primeira e última milha concluído. Conclusão: começar pelo ponto; entrega local só como teste, se houver pedidos dentro da cidade. Guia e README alinhados ao estudo, e dados do imóvel retirados das páginas |
+| 03/12/2026 | Estudo de primeira e última milha concluído. Conclusão: começar pelo ponto; entrega local só como teste, se houver pedidos dentro da cidade. Guia e README alinhados ao estudo, e dados do imóvel retirados das páginas. Mapas conferidos no mesmo dia: 10 Agências Mercado Livre em São Carlos, a mais próxima a 454 m do ponto, 5 pontos dos Correios e 2 da Pegaki; falta o mapa da Shopee. O guia passou a morar no `index.html` |
 | 18/11/2026 | Guia para o Chico publicado como página inicial. Decisões: ME (SLU) com contador, foco em ponto de coleta, operação em abril de 2027. O guia registra que o protocolo de outubro foi cancelado, porque a abertura não segue sem contador; o contador abre de novo |
 | 23/10/2026 | Protocolo de licenciamento prévio (VRE) gerado e cadastro inicial do CNPJ protocolado no Facilita SP. Projeto estruturado sob governança de TPM, com roadmap, escopo de mercado e budget inicial |
 
@@ -39,7 +40,7 @@ Os demais sites oficiais estão na aba "Sites e dúvidas" do guia.
 
 ### 4.1. Como Funciona Este Mercado
 
-- **Ponto de coleta:** a plataforma paga por pacote recebido, guardado e entregue ao motorista dela. A Shopee paga de R$ 0,70 a R$ 0,20 por pacote, conforme a faixa de volume do mês; o Mercado Livre não publica a tabela. Volume e tarifa são decididos pela plataforma.
+- **Ponto de coleta:** a plataforma paga por pacote recebido, guardado e entregue ao motorista dela. A Shopee paga de R$ 0,70 a R$ 0,20 por pacote, conforme a faixa de volume do mês; o Mercado Livre não publica a tabela. Volume e tarifa são decididos pela plataforma. O mapa oficial já mostra 10 Agências Mercado Livre em São Carlos, a mais próxima a 454 m do ponto, o que torna a aprovação nesse endereço menos provável; falta conferir o mapa da Shopee.
 - **Rede da plataforma:** coleta no vendedor (primeira milha), transferência entre centros e entrega ao comprador (última milha) são pagas por rota, no valor que a plataforma define. Com motorista contratado, a conta do estudo fica perto de zero ou negativa.
 - **Entrega local:** o vendedor contrata quem busca e entrega no mesmo dia, dentro da cidade, e o preço é combinado com ele. É a única linha com preço próprio, mas o volume em São Carlos não foi medido e a conta de proporção indica que é pequeno.
 - **Embalagens:** venda de materiais básicos e embalagem como serviço seguem em avaliação, sem estoque. Se avançar, o foco fica nos itens de maior giro: caixas padronizadas, fitas adesivas e plástico bolha.
@@ -58,13 +59,14 @@ Os demais sites oficiais estão na aba "Sites e dúvidas" do guia.
 - **Comunicação direta:** simplificar os processos com os órgãos municipais. O grau de risco do licenciamento depende das atividades escolhidas com o contador.
 - **Contrato antes de serviço novo:** o contrato da Agência Shopee proíbe o ponto de coletar em vendedores, pagar alguém para coletar e ser motorista da Shopee. Antes de oferecer coleta, entrega ou embalagem, perguntar por escrito a cada plataforma.
 - **MVP enxuto:** primeiro aprovar e operar o ponto. A entrega local só entra como teste se as conversas com vendedores mostrarem pedidos dentro da cidade.
-- **Uma fonte por assunto:** o guia traz o plano em linguagem simples, o estudo traz a análise e as fontes, e este README resume e registra o log.
+- **O `index.html` é a página do site:** toda mudança de informação entra nele, no estudo e neste README no mesmo commit. O `guia-para-o-chico.html` só redireciona.
+- **Uma fonte por assunto:** o `index.html` traz o plano em linguagem simples, o estudo traz a análise e as fontes, e este README resume e registra o log.
 
 ## 5. Cronograma e Passo a Passo (Roadmap)
 
 | Período | O que fazer | Situação |
 | --- | --- | --- |
-| Dez/2026 | Confirmar com a Prefeitura o uso do imóvel. Pedir 3 orçamentos de contador. Perguntar por escrito à Shopee e ao Mercado Livre o que o contrato do ponto permite. Conversar com 20 vendedores. Começar a reforma leve | Em andamento |
+| Dez/2026 | Conferir o mapa de Agências Shopee no CEP do ponto, antes de gastar na reforma. Confirmar com a Prefeitura o uso do imóvel. Pedir 3 orçamentos de contador. Perguntar por escrito à Shopee e ao Mercado Livre o que o contrato do ponto permite. Conversar com 20 vendedores. Começar a reforma leve | Em andamento |
 | 15/01/2027 | Marco: com as conversas feitas, decidir se vale testar a entrega local | Previsto |
 | Jan/2027 | Abrir o CNPJ como ME (SLU), com inscrições estadual e municipal. Terminar a reforma e comprar os equipamentos | Previsto |
 | Fev/2027 | Alvará e Bombeiros. Pintar o muro. Câmeras e internet. Teste de entrega local de 01/02 a 12/03, só se o marco de janeiro passar | Previsto |
